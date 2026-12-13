@@ -88,6 +88,15 @@ Ejecutar de todas formas, si Windows ofrece esa opción.
 
 No desactives Microsoft Defender ni otras protecciones de seguridad de Windows.
 
+## Verificación de integridad y seguridad
+
+se puede verificar la integridad con el siguiente comando en un terminal de windows
+
+certutil -hashfile Sudoku925_App_V4a.exe SHA256
+
+comprobar que el código coincide con el del archivo SHA256SUMS.txt
+
+
 ## Colaboración voluntaria
 
 Sudoku App es de descarga y uso gratuitos.
