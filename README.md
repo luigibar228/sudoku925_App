@@ -72,6 +72,22 @@ No se deben eliminar ni modificar los símbolos o separadores del ejemplo.
 
 La aplicación incluye español e inglés.
 
+## Advertencia de seguridad de windows
+
+Advertencia de seguridad de Windows
+
+Sudoku App es una aplicación independiente de distribución gratuita. Como se trata de un programa nuevo que todavía no cuenta con firma digital de editor, Windows 10/11 puede mostrar una advertencia de Microsoft Defender SmartScreen al intentar ejecutarlo.
+
+El mensaje «Windows protegió su PC» indica que Windows no reconoce todavía la reputación del ejecutable. No significa por sí mismo que el archivo contenga un virus.
+
+Si descargaste Sudoku App desde este repositorio oficial de GitHub y verificaste que se trata del archivo publicado por su desarrollador, podés seleccionar:
+
+Más información.
+
+Ejecutar de todas formas, si Windows ofrece esa opción.
+
+No desactives Microsoft Defender ni otras protecciones de seguridad de Windows.
+
 ## Colaboración voluntaria
 
 Sudoku App es de descarga y uso gratuitos.
