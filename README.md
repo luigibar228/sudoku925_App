@@ -96,6 +96,14 @@ certutil -hashfile Sudoku925_App_V4a.exe SHA256
 
 comprobar que el código coincide con el del archivo SHA256SUMS.txt
 
+## About
+
+Sudoku 925 — Versión [4a]
+Acerca de: Aplicación de Sudoku para tableros hasta 25x25. Desarrollado por Gustavo Gelardi. © 2026.
+
+## Ayuda y Soporte:
+• Descargas y actualizaciones: Disponibles en nuestro repositorio oficial en GitHub (https://github.com/luigibar228/sudoku925_App).
+• Reportar errores o sugerencias: Puedes abrir un Issue en GitHub o escribirnos directamente a soporte.sudoku925@gmail.com. (Por favor, indica el sistema operativo y la versión de la app que estás usando).
 
 ## Colaboración voluntaria
 
