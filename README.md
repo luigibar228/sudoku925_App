@@ -8,7 +8,7 @@ Sudoku App permite trabajar con tableros de diferentes dimensiones e incorpora h
 
 Descargá el ejecutable desde este repositorio:
 
-**SudokuApp_V4a.exe**
+**SudokuApp_V4b.exe**
 
 No necesitás instalar Python ni wxPython.
 
@@ -92,13 +92,13 @@ No desactives Microsoft Defender ni otras protecciones de seguridad de Windows.
 
 se puede verificar la integridad con el siguiente comando en un terminal de windows
 
-certutil -hashfile Sudoku925_App_V4a.exe SHA256
+certutil -hashfile Sudoku925_App_V4b.exe SHA256
 
-comprobar que el código coincide con el del archivo SHA256SUMS.txt
+comprobar que el código coincide con el del archivo SHA256SUMS_v4b.txt
 
 ## About
 
-Sudoku 925 — Versión [4a]
+Sudoku 925 — Versión [4b]
 Acerca de: Aplicación de Sudoku para tableros hasta 25x25. Desarrollado por Gustavo Gelardi. © 2026.
 
 ## Ayuda y Soporte:
